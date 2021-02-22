@@ -1,0 +1,1 @@
+All about models in AyaPingPing JS
