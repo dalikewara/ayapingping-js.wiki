@@ -1,0 +1,1 @@
+All about controller in AyaPingPing JS
