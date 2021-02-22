@@ -1,0 +1,1 @@
+All about plugins in AyaPingPing JS
